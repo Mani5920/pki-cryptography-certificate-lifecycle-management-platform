@@ -1,3 +1,13 @@
+# 🔐 PKI, Cryptography & Certificate Lifecycle Management Platform
+
+Enterprise-grade Public Key Infrastructure (PKI) platform demonstrating certificate lifecycle management, OpenSSL automation, cryptographic operations, certificate inventory, monitoring, reporting, and Infrastructure as Code.
+
+---
+
+## 🚀 Enterprise PKI Solution
+
+This project demonstrates the implementation of an enterprise-style Public Key Infrastructure (PKI) platform using OpenSSL, Python automation, DevSecOps practices, Infrastructure as Code, and comprehensive operational reporting.
+
 # PKI, Cryptography & Certificate Lifecycle Management Platform
 
 A runnable cybersecurity and systems-infrastructure portfolio project demonstrating a two-tier PKI, X.509 certificate issuance, applied cryptography, certificate discovery, inventory, expiry monitoring, revocation, compliance reporting, cross-platform administration and CI/CD.
