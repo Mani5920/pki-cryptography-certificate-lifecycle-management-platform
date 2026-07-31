@@ -1,0 +1,6 @@
+- name: Deploy Root CA trust
+  hosts: linux_servers
+  become: true
+  tasks:
+  - copy: {src: ../../lab/pki/root/certs/root-ca.crt, dest: /usr/local/share/ca-certificates/portfolio-root-ca.crt, mode: '0644'}
+  - command: update-ca-certificates

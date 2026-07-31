@@ -1,0 +1,4 @@
+CertificateInventory_CL
+| extend DaysRemaining=datetime_diff('day',todatetime(NotAfter_t),now())
+| where DaysRemaining <= 90
+| summarize Count=count() by Risk=case(DaysRemaining<0,'Expired',DaysRemaining<=30,'Critical',DaysRemaining<=60,'High','Warning')

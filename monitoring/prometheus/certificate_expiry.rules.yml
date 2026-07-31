@@ -1,0 +1,12 @@
+groups:
+- name: certificate-lifecycle
+  rules:
+  - alert: CertificateExpiresWithin30Days
+    expr: certificate_days_remaining < 30
+    for: 10m
+    labels: {severity: high}
+    annotations: {summary: "Certificate {{ $labels.common_name }} expires soon"}
+  - alert: CertificateExpired
+    expr: certificate_days_remaining < 0
+    for: 1m
+    labels: {severity: critical}

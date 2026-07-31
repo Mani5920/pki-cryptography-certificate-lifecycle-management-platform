@@ -1,0 +1,3 @@
+CREATE TABLE certificates(sha256_fingerprint VARCHAR(64) PRIMARY KEY,common_name VARCHAR(255),issuer VARCHAR(255),serial_number VARCHAR(128),owner_email VARCHAR(255),application_name VARCHAR(255),environment VARCHAR(32),not_before TIMESTAMP,not_after TIMESTAMP,status VARCHAR(32),last_scanned_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP);
+CREATE TABLE certificate_events(event_id BIGSERIAL PRIMARY KEY,fingerprint VARCHAR(64),event_type VARCHAR(64),actor VARCHAR(255),event_time TIMESTAMP DEFAULT CURRENT_TIMESTAMP,outcome VARCHAR(32),details TEXT);
+CREATE INDEX idx_certificate_expiry ON certificates(not_after);

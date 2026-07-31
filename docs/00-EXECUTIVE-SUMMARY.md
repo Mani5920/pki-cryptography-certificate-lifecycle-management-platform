@@ -1,0 +1,3 @@
+# Executive Summary
+
+This platform demonstrates secure and auditable PKI, cryptography and certificate lifecycle management across Windows, Linux, applications and cloud-support services. It addresses certificate-expiry outages, weak cryptography, fragmented ownership and limited operational visibility. Outputs include a two-tier CA, automated inventory, risk incidents, compliance reports and cross-platform operations scripts.

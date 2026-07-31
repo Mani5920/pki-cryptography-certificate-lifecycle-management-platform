@@ -1,0 +1,3 @@
+param([int]$WarningDays=90,[string]$OutputCsv='.\evidence\reports\windows_certificate_inventory.csv')
+$results=Get-ChildItem Cert:\LocalMachine\My -ErrorAction SilentlyContinue | ForEach-Object {$days=[math]::Floor(($_.NotAfter-(Get-Date)).TotalDays); [PSCustomObject]@{Subject=$_.Subject;Issuer=$_.Issuer;Thumbprint=$_.Thumbprint;NotAfter=$_.NotAfter;DaysRemaining=$days;Status=if($days-lt 0){'EXPIRED'}elseif($days-le $WarningDays){'EXPIRING'}else{'VALID'};HasPrivateKey=$_.HasPrivateKey}}
+New-Item -ItemType Directory -Force -Path (Split-Path $OutputCsv)|Out-Null; $results|Export-Csv $OutputCsv -NoTypeInformation; $results|Format-Table -AutoSize

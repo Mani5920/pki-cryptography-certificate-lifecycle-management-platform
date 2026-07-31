@@ -1,0 +1,14 @@
+.env
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+lab/pki/**/private/
+lab/pki/private/
+lab/pki/**/newcerts/
+lab/pki/**/index.txt*
+lab/pki/**/serial*
+lab/pki/**/crlnumber*
+*.db
+*.log
+.DS_Store

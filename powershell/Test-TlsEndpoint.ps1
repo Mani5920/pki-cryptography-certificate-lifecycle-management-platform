@@ -1,0 +1,2 @@
+param([Parameter(Mandatory=$true)][string]$HostName,[int]$Port=443)
+$tcp=[Net.Sockets.TcpClient]::new($HostName,$Port); $ssl=[Net.Security.SslStream]::new($tcp.GetStream(),$false,({$true})); try{$ssl.AuthenticateAsClient($HostName);$c=[Security.Cryptography.X509Certificates.X509Certificate2]::new($ssl.RemoteCertificate);[PSCustomObject]@{Host=$HostName;Subject=$c.Subject;Issuer=$c.Issuer;Thumbprint=$c.Thumbprint;NotAfter=$c.NotAfter;DaysRemaining=[math]::Floor(($c.NotAfter-(Get-Date)).TotalDays)}}finally{$ssl.Dispose();$tcp.Dispose()}

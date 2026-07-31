@@ -1,0 +1,15 @@
+{
+  "aes_256_gcm": {
+    "verified": true
+  },
+  "rsa_pss_sha256": {
+    "verified": true,
+    "signature_bytes": 256
+  },
+  "ecdsa_p256": {
+    "verified": true,
+    "signature_bytes": 72
+  },
+  "sha256": "1e329247925f51636d26f705e14b7f22f61e66295e75beb92407b350610b8c31",
+  "note": "Ephemeral keys are not saved."
+}

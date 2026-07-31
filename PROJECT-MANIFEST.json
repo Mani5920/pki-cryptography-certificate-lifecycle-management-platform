@@ -1,0 +1,552 @@
+[
+  {
+    "path": ".env.example",
+    "bytes": 115,
+    "sha256": "d2e333c00c1c2df8a4adc32b2155b640df2891ee7d875ffeabbcec6b7fba888f"
+  },
+  {
+    "path": ".github/workflows/ci.yml",
+    "bytes": 438,
+    "sha256": "478b42720c4f6cb1f3e572e6622538705e4858d4d929bf2f6e9e1d58613e37e9"
+  },
+  {
+    "path": ".gitignore",
+    "bytes": 188,
+    "sha256": "9592035a76e82cd9b71eb90e26736a81d01994e5ff8ba76bc1af6a5f55ac4d0c"
+  },
+  {
+    "path": ".vscode/extensions.json",
+    "bytes": 155,
+    "sha256": "e957998db80035804d05e7738ebbe847dd1e68ccaac7eacebe94d47b711e086f"
+  },
+  {
+    "path": ".vscode/settings.json",
+    "bytes": 184,
+    "sha256": "26a52d209daa05a7ce7bf4c8c509ede1d4ab7039a4b0791472644875fb684b11"
+  },
+  {
+    "path": "Dockerfile",
+    "bytes": 283,
+    "sha256": "5dbbbd498d5f13a59fba2c003a2f69e8b9b3e10a955bfbc9e6035bccc507538a"
+  },
+  {
+    "path": "LICENSE",
+    "bytes": 53,
+    "sha256": "de607f2fbd17c2b3736781268f6008b3292f061b49064360c1077f15c9790f96"
+  },
+  {
+    "path": "README.md",
+    "bytes": 2299,
+    "sha256": "f3e82cc52ae89799951c84c3f46e152c4ec4122c03abeef013ad456c50f2e7f2"
+  },
+  {
+    "path": "SETUP-WINDOWS-VSCODE.md",
+    "bytes": 373,
+    "sha256": "04a686baf224766a9e601a1336bed2213fae19ef522185336eba6c4f20fe149c"
+  },
+  {
+    "path": "ansible/playbooks/deploy_trust.yml",
+    "bytes": 242,
+    "sha256": "a60e0e1235ad41351707863300f00656389445864784b5a4f9483cbba8378d53"
+  },
+  {
+    "path": "app/__init__.py",
+    "bytes": 20,
+    "sha256": "c596b014587cd2e8fb30730925758572ece45f6f5f5641ee4b9353e5d24c09ff"
+  },
+  {
+    "path": "app/__pycache__/__init__.cpython-313.pyc",
+    "bytes": 207,
+    "sha256": "5b28ba0163900bac7261a240e7c23c4e3873c5b419dbb87df64fbdada4391bac"
+  },
+  {
+    "path": "app/__pycache__/certificate_utils.cpython-313.pyc",
+    "bytes": 6103,
+    "sha256": "a50a7ce6ae5f9e4276ce9eea689fad0ce90b350c2fa73160c4a52bebe9ac0b3f"
+  },
+  {
+    "path": "app/__pycache__/cli.cpython-313.pyc",
+    "bytes": 3957,
+    "sha256": "abdf7b50bbfab7ee045de3b1cf4dc9484195e50573ded946069e5a24aa7dc660"
+  },
+  {
+    "path": "app/__pycache__/crypto_demo.cpython-313.pyc",
+    "bytes": 3516,
+    "sha256": "057c1653127404cccbb5b5a3e5f8365a23cd7f5251503e07b154d06a2473ddc9"
+  },
+  {
+    "path": "app/__pycache__/database.cpython-313.pyc",
+    "bytes": 4063,
+    "sha256": "2f794ba5e792acfb14c89b937f874b0b8484e5c76cf588aeb531c74d90f95fa3"
+  },
+  {
+    "path": "app/__pycache__/models.cpython-313.pyc",
+    "bytes": 1131,
+    "sha256": "eda0b7730e20000840e056ce27c1ab6de0aa0724d063ec8c88ef0fa39c23b0bd"
+  },
+  {
+    "path": "app/__pycache__/reporting.cpython-313.pyc",
+    "bytes": 4091,
+    "sha256": "2ba07e7727ce6cfe3e7d16938f3eee621f2848cd78c552cfb1cc5b8b3e653560"
+  },
+  {
+    "path": "app/certificate_utils.py",
+    "bytes": 2728,
+    "sha256": "32e88bdd973b2e3ef8c162cb895d7b36b0a10244cbac3c5c039bff08e05fe682"
+  },
+  {
+    "path": "app/cli.py",
+    "bytes": 1950,
+    "sha256": "ce78c633eed22dbbcca740e6d230c11a20c36e9f900d80b57e336c4e8a828108"
+  },
+  {
+    "path": "app/crypto_demo.py",
+    "bytes": 1409,
+    "sha256": "e9b5abd12a0e3238aba0d7d4f1814495312c61f9f17a96cd037c60ca96e00ec6"
+  },
+  {
+    "path": "app/database.py",
+    "bytes": 2426,
+    "sha256": "661a8d674e76471130c5521a07db8d5bc63e528bbacc925eedd56f330f252a05"
+  },
+  {
+    "path": "app/models.py",
+    "bytes": 399,
+    "sha256": "bae80562e8f0c40ffacb267f7c1b9ac941c99ffa63e0a08b071f774c6ed2f99e"
+  },
+  {
+    "path": "app/reporting.py",
+    "bytes": 1573,
+    "sha256": "9b6521763c7db8f82b98adf07190f08b58a5d54999ac7a5fc1b46ca7cc1eb421"
+  },
+  {
+    "path": "bash/check_certificate_expiry.sh",
+    "bytes": 244,
+    "sha256": "4c7e5acd3eca64a21b309b37cc3cd648479d2ccbfddd9bdc8c0ae42ea93a9d2b"
+  },
+  {
+    "path": "bash/install_ca_trust_ubuntu.sh",
+    "bytes": 168,
+    "sha256": "b07f57b30afee68c4427f2b76f3bd828f60304cbdffafbfb91bb900bf5495643"
+  },
+  {
+    "path": "docker-compose.yml",
+    "bytes": 137,
+    "sha256": "e142c34c005b81312fed6e3d9f0b62ab3f587c7dfe10cb98a8735cf8169b9e10"
+  },
+  {
+    "path": "docs/00-EXECUTIVE-SUMMARY.md",
+    "bytes": 430,
+    "sha256": "8f341f3d7b4adc87804313104679fd210c02e6a4b7d627da9aa788061e80d5aa"
+  },
+  {
+    "path": "docs/01-PROJECT-CHARTER.md",
+    "bytes": 407,
+    "sha256": "f9a466397afe848e0ab8fb39b4b5ef0718a51cb4935bee3700543d87692b971e"
+  },
+  {
+    "path": "docs/02-REQUIREMENTS.md",
+    "bytes": 431,
+    "sha256": "ebfe6af4a57f556e4e1c158650d8b4e7e5ffe66522ce25e6d32997a87340613e"
+  },
+  {
+    "path": "docs/03-SOLUTION-ARCHITECTURE.md",
+    "bytes": 398,
+    "sha256": "3e19040440ea521a0b72888016794eaf1b85550618ec0dcd403fcf8399704158"
+  },
+  {
+    "path": "docs/04-HIGH-LEVEL-DESIGN.md",
+    "bytes": 236,
+    "sha256": "4db45259691793e8772f727068c7db61d61a5f21f8dcab29f8c748a8416bc725"
+  },
+  {
+    "path": "docs/05-LOW-LEVEL-DESIGN.md",
+    "bytes": 256,
+    "sha256": "5e2caa71f9a55609654c93f1fd6db86507802ea77d07b55f4ba8a62fe7425c80"
+  },
+  {
+    "path": "docs/06-CERTIFICATE-POLICY-CPS.md",
+    "bytes": 377,
+    "sha256": "9c70c56e608324dc06e243f92d778b0bd81103674391f00ca96044d1ae239854"
+  },
+  {
+    "path": "docs/07-CRYPTOGRAPHY-DESIGN.md",
+    "bytes": 333,
+    "sha256": "d5fbd6385d058d4ae73b2a83805a21f4d9ccb645c53fd6d16d34a96e392a7884"
+  },
+  {
+    "path": "docs/08-LIFECYCLE-DESIGN.md",
+    "bytes": 347,
+    "sha256": "5548b2435c0210aa63f11501883133d3d3165b5d54471a4cc9933c2ff97f1441"
+  },
+  {
+    "path": "docs/09-THREAT-MODEL.md",
+    "bytes": 297,
+    "sha256": "a73d2309ec4f8a3c1d5ddf5b6181de60b1d65ae4de444230896a2dfb1131bee2"
+  },
+  {
+    "path": "docs/10-TEST-STRATEGY.md",
+    "bytes": 330,
+    "sha256": "d4b6ec5d0169ef09203432a337130fb20c006e8894c0d5a1c4aa9c6634fbcda5"
+  },
+  {
+    "path": "docs/11-DEPLOYMENT-GUIDE.md",
+    "bytes": 275,
+    "sha256": "986fdf743cdc60c0a8c9e27d861b38ccdc2d8e8ceae5b2c1b4d76aa0c552c741"
+  },
+  {
+    "path": "docs/12-OPERATIONS-RUNBOOK.md",
+    "bytes": 310,
+    "sha256": "5a6531755e5e76e8f6d42b5621904ae5a2daae1c3caf61180cb3157cf763b690"
+  },
+  {
+    "path": "docs/13-DISASTER-RECOVERY.md",
+    "bytes": 299,
+    "sha256": "6ca1dff2251954e76237960b035e3d014f7a3a9ee4fd910f9432a9477a9cee0b"
+  },
+  {
+    "path": "docs/14-INTERVIEW-GUIDE.md",
+    "bytes": 391,
+    "sha256": "70853c42a6f452013577e72618ecacbd3dc4671db2a776e6df478e4cbf7d055f"
+  },
+  {
+    "path": "docs/15-LINKEDIN-AND-CV.md",
+    "bytes": 718,
+    "sha256": "8ee22107264edfeed52569e3a13039763223b985514738bef8e7a41b5cc7dbb0"
+  },
+  {
+    "path": "docs/16-GITHUB-CHECKLIST.md",
+    "bytes": 318,
+    "sha256": "fef78d8a15664d860bd19da4cd2096a91b3191d67a4384415381f65b5ff7e969"
+  },
+  {
+    "path": "evidence/reports/.gitkeep",
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+    "path": "evidence/reports/certificate_inventory.csv",
+    "bytes": 1452,
+    "sha256": "7a15b36ae1f97912bd020af332f215f561f1df05227ba458bf070b7210234b50"
+  },
+  {
+    "path": "evidence/reports/certificate_inventory.html",
+    "bytes": 2810,
+    "sha256": "9a8742d4ff60312dc959da09ce0088c101b18151aa39c477630e09601f102574"
+  },
+  {
+    "path": "evidence/reports/certificate_inventory.json",
+    "bytes": 2910,
+    "sha256": "bcdfe7a1afa9a5001195fdb27512e917f1c12f7e46c4cbb5cbbcdc38c33d5eff"
+  },
+  {
+    "path": "evidence/reports/cryptography_demo.json",
+    "bytes": 317,
+    "sha256": "e62dfe9604cf6d01e0546df5c51fc77d2394e97870c9faac75682938eb279dff"
+  },
+  {
+    "path": "evidence/reports/demo_summary.json",
+    "bytes": 71,
+    "sha256": "e6e1f647edc1f24625052fbea29ef30ad9a6f5c87fa625ca5c6e46b9b3610640"
+  },
+  {
+    "path": "evidence/reports/pki_inventory.db",
+    "bytes": 24576,
+    "sha256": "56557a438950df9cdebbc6c5d86dd0309b8acbfc8dab244ffef7ddbdb36cc675"
+  },
+  {
+    "path": "evidence/screenshots/.gitkeep",
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+    "path": "evidence/verification-demo.log",
+    "bytes": 12531,
+    "sha256": "9e180c811df18de815c7465ad5b7f4ac444780078e7202249e411d2e9d214ea5"
+  },
+  {
+    "path": "evidence/verification-tests.log",
+    "bytes": 352,
+    "sha256": "d1ad18feaa34f42dc647aa75b0e3d5bc5c093ce9b03336385b3b7961266290f9"
+  },
+  {
+    "path": "lab/pki/admin-client.csr",
+    "bytes": 1001,
+    "sha256": "d3f3d7e631b02ec48fcab6b5c3ffd67d805823343d45ab8cba0c1b03289cafe8"
+  },
+  {
+    "path": "lab/pki/api-service.csr",
+    "bytes": 521,
+    "sha256": "e865903e50a21d700b3e49ab372cb6bb6fae7dc7ab84ef1e79253f05be963c6d"
+  },
+  {
+    "path": "lab/pki/ca-chain.pem",
+    "bytes": 3789,
+    "sha256": "781adff57a8547b9feed0083c3e51e4c1384fb5496a131767cf452fdfc6b195e"
+  },
+  {
+    "path": "lab/pki/certs/admin-client.crt",
+    "bytes": 1517,
+    "sha256": "ea2053f2ad7c4bb9f6923c854b9f742ba325f70a5d7d4fbcccadb814e46641b2"
+  },
+  {
+    "path": "lab/pki/certs/api-service.crt",
+    "bytes": 1261,
+    "sha256": "d042e926d1232227ff61f8e1955a75394779d83140f6e9d0f51f52de4d078e3b"
+  },
+  {
+    "path": "lab/pki/certs/web-server.crt",
+    "bytes": 1549,
+    "sha256": "84e0babf15049fb9ed03f98569eaf760a2434a90ea5f752ff1b31f33fcbabc3a"
+  },
+  {
+    "path": "lab/pki/issuing/certs/issuing-ca.crt",
+    "bytes": 1797,
+    "sha256": "e39d0d0c7f2c0f9216bfb0bde27f5e4b0d4e472e0c4473b1f995101290eecec0"
+  },
+  {
+    "path": "lab/pki/issuing/crl/issuing-ca.crl",
+    "bytes": 808,
+    "sha256": "d25e4b0a8c6a2ddc0feea61590dfdbd58d33d5fcc0787cce98639a76b783e448"
+  },
+  {
+    "path": "lab/pki/issuing/crlnumber",
+    "bytes": 5,
+    "sha256": "d6a1a767319c3bf2a337b16e3a14916f63e432872e0f8df1cb73b32a8b338ae4"
+  },
+  {
+    "path": "lab/pki/issuing/crlnumber.old",
+    "bytes": 5,
+    "sha256": "83c02ac2d48c863dab2ccf6870455aadfc2cec073b8db269b517c879d76aa6d9"
+  },
+  {
+    "path": "lab/pki/issuing/csr/issuing-ca.csr",
+    "bytes": 1322,
+    "sha256": "c432a6303aaa250b9bcba4832aa4d80b6d6b489cda7298d5f523834e63ddf7d5"
+  },
+  {
+    "path": "lab/pki/issuing/index.txt",
+    "bytes": 306,
+    "sha256": "3f21e6d077d1d694d70d98d986e1fdfb21a775b9d1f120070dc229ac6cb623a4"
+  },
+  {
+    "path": "lab/pki/issuing/index.txt.attr",
+    "bytes": 20,
+    "sha256": "8a5810d71338d736b81a3ee0e91aca117a2480085bc7073dc986bb8b0ca6593f"
+  },
+  {
+    "path": "lab/pki/issuing/index.txt.attr.old",
+    "bytes": 20,
+    "sha256": "8a5810d71338d736b81a3ee0e91aca117a2480085bc7073dc986bb8b0ca6593f"
+  },
+  {
+    "path": "lab/pki/issuing/index.txt.old",
+    "bytes": 203,
+    "sha256": "ed01b3b05480c8fe22b32739bfa0251d9a04223e9bfa6e06a37706ca476eb604"
+  },
+  {
+    "path": "lab/pki/issuing/newcerts/1000.pem",
+    "bytes": 1549,
+    "sha256": "84e0babf15049fb9ed03f98569eaf760a2434a90ea5f752ff1b31f33fcbabc3a"
+  },
+  {
+    "path": "lab/pki/issuing/newcerts/1001.pem",
+    "bytes": 1261,
+    "sha256": "d042e926d1232227ff61f8e1955a75394779d83140f6e9d0f51f52de4d078e3b"
+  },
+  {
+    "path": "lab/pki/issuing/newcerts/1002.pem",
+    "bytes": 1517,
+    "sha256": "ea2053f2ad7c4bb9f6923c854b9f742ba325f70a5d7d4fbcccadb814e46641b2"
+  },
+  {
+    "path": "lab/pki/issuing/private/issuing-ca.key",
+    "bytes": 2484,
+    "sha256": "54502ea1e6c4088b2f701c96bed6f952be748e2802347713abe0c1f3c647b897"
+  },
+  {
+    "path": "lab/pki/issuing/serial",
+    "bytes": 5,
+    "sha256": "bc0dbc57b7c9fad9c1d17d12db699ca1ea7d12221113f47c0dca5a11eaeaf7ce"
+  },
+  {
+    "path": "lab/pki/issuing/serial.old",
+    "bytes": 5,
+    "sha256": "8d2510d85c94c519a91dbab464e232a824442bc7f6ef8901d8b5534825373878"
+  },
+  {
+    "path": "lab/pki/private/admin-client.key",
+    "bytes": 1704,
+    "sha256": "00a43ea5a97e2c113aa47732454dc2c0f8db740f4e13e4cee00e11456dbc1e68"
+  },
+  {
+    "path": "lab/pki/private/api-service.key",
+    "bytes": 241,
+    "sha256": "741df5df35667cd310e6c48629f6e8c6f75dc7d79957d0df00a7ec33425a6ea3"
+  },
+  {
+    "path": "lab/pki/private/web-server.key",
+    "bytes": 1704,
+    "sha256": "b4b738f7ec190b65b563f49a3ccf44c80e23c6b5bdf29186887ea37b74480395"
+  },
+  {
+    "path": "lab/pki/root/certs/root-ca.crt",
+    "bytes": 1992,
+    "sha256": "57305c6d17934ba423f06bb9dd287116c6156ad86ca3f45862bf0cfe9e45d3fd"
+  },
+  {
+    "path": "lab/pki/root/index.txt",
+    "bytes": 90,
+    "sha256": "71421e42028f675c586a884f5c77c5b82b13f97129ca8d77db38aca8d05f3a60"
+  },
+  {
+    "path": "lab/pki/root/index.txt.attr",
+    "bytes": 20,
+    "sha256": "8a5810d71338d736b81a3ee0e91aca117a2480085bc7073dc986bb8b0ca6593f"
+  },
+  {
+    "path": "lab/pki/root/index.txt.old",
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+    "path": "lab/pki/root/newcerts/1000.pem",
+    "bytes": 1797,
+    "sha256": "e39d0d0c7f2c0f9216bfb0bde27f5e4b0d4e472e0c4473b1f995101290eecec0"
+  },
+  {
+    "path": "lab/pki/root/private/root-ca.key",
+    "bytes": 3268,
+    "sha256": "f006792a359a68c623d2a51e29457ff23b39f9c1e152c2e592eabc7c5bc2faad"
+  },
+  {
+    "path": "lab/pki/root/serial",
+    "bytes": 5,
+    "sha256": "d6a1a767319c3bf2a337b16e3a14916f63e432872e0f8df1cb73b32a8b338ae4"
+  },
+  {
+    "path": "lab/pki/root/serial.old",
+    "bytes": 5,
+    "sha256": "83c02ac2d48c863dab2ccf6870455aadfc2cec073b8db269b517c879d76aa6d9"
+  },
+  {
+    "path": "lab/pki/web-server.csr",
+    "bytes": 1066,
+    "sha256": "c144280937e59efeda53b44bd95b71c17917d633eb2dc154ce0b8298226d81f1"
+  },
+  {
+    "path": "monitoring/prometheus/certificate_expiry.rules.yml",
+    "bytes": 370,
+    "sha256": "b217d51484c267a8228145e17bbcf98244545a3bfde1dbe70a99d018705feb9a"
+  },
+  {
+    "path": "monitoring/sentinel/certificate_hunting.kql",
+    "bytes": 255,
+    "sha256": "2a3ef98aaf9a6722d3a36497df0a1efc47c7669ceaa1ea9e3f975e82f0a51289"
+  },
+  {
+    "path": "openssl/issuing-ca.cnf",
+    "bytes": 1102,
+    "sha256": "da1972b8c9ff8d1a896910aebe4b9f18b7d2ca9687bbfc3a766526fe386a7471"
+  },
+  {
+    "path": "openssl/root-ca.cnf",
+    "bytes": 960,
+    "sha256": "53990c9e61241ba289a2ff646b58744bad66a7a497b5e1aca933ccde67f4c293"
+  },
+  {
+    "path": "powershell/Get-CertificateInventory.ps1",
+    "bytes": 651,
+    "sha256": "e93be93b2b40208d241f77c8bedd9128b629e774fc8c185265b2dee0bc2a2748"
+  },
+  {
+    "path": "powershell/Test-TlsEndpoint.ps1",
+    "bytes": 541,
+    "sha256": "7b208ff3234cc9eae88cdf55ae65255cc6ca4fbe12ac7ceced4ddcda53a26335"
+  },
+  {
+    "path": "pyproject.toml",
+    "bytes": 163,
+    "sha256": "991d6f9c251437607d30586528928d131fc6be4ab86da7248cb2eef41994594e"
+  },
+  {
+    "path": "requirements.txt",
+    "bytes": 21,
+    "sha256": "ba5dd4592ae2d0d83245ce3e3ef8be50cd4bf93fc2fb9577caf7219d2ac3800d"
+  },
+  {
+    "path": "scripts/bootstrap_pki.py",
+    "bytes": 2646,
+    "sha256": "e7294a7d936aae768b670ff1bad9595a9dac44954458eafc4e0a37259de2cbb6"
+  },
+  {
+    "path": "scripts/run_demo.py",
+    "bytes": 960,
+    "sha256": "342923ebd6d15b5722ca1844633038e1bfd6f1fc5bc332f0fe4d4cc98e14a433"
+  },
+  {
+    "path": "sql/schema.sql",
+    "bytes": 609,
+    "sha256": "ae8f612b94683605b4cb96a45e2b3a756b07851a4af610c7772810a47db1556e"
+  },
+  {
+    "path": "terraform/azure/main.tf",
+    "bytes": 884,
+    "sha256": "ca9bd2c49852fae05a74eeba298403d70ac831a15665988a8386914bbef03f2e"
+  },
+  {
+    "path": "tests/__pycache__/test_certificate_utils.cpython-313.pyc",
+    "bytes": 2128,
+    "sha256": "c8e7e9fbefe25330ba20f58d471546e27b6becf2a7bc41a5ddfffac6e1650edf"
+  },
+  {
+    "path": "tests/__pycache__/test_crypto_demo.cpython-313.pyc",
+    "bytes": 968,
+    "sha256": "423de9e670280c6ce19a8d10fcf83692400d9c82a29713ccf3a03f8e83c9d879"
+  },
+  {
+    "path": "tests/__pycache__/test_database.cpython-313.pyc",
+    "bytes": 1175,
+    "sha256": "ba73556df7efb0dd7a15aaabb832123548263e6837b7076a9972e98e0a286d40"
+  },
+  {
+    "path": "tests/test_certificate_utils.py",
+    "bytes": 704,
+    "sha256": "a6175a2074f4c1cbbb6167ef9916389abad5e1507b2b8a73f7f46f22f48f2b8f"
+  },
+  {
+    "path": "tests/test_crypto_demo.py",
+    "bytes": 257,
+    "sha256": "9c9ee2ba84aef396040682267aa9817430ce04fbd1865673aa95bf73baa44bb0"
+  },
+  {
+    "path": "tests/test_database.py",
+    "bytes": 398,
+    "sha256": "1850c364d50f9add7c74621cf00e4399ceaff9ba753f0156d869db811b472540"
+  },
+  {
+    "path": "wiki/Architecture.md",
+    "bytes": 93,
+    "sha256": "3b2994359a18395cc52b8734b405235903e13af5d846858feba344bfd39c6a32"
+  },
+  {
+    "path": "wiki/Demo-Guide.md",
+    "bytes": 72,
+    "sha256": "e82b21f7d88629dd8bfdeef0e4adec399d5e44f2a8220bdb6e9feab3674a2096"
+  },
+  {
+    "path": "wiki/Home.md",
+    "bytes": 93,
+    "sha256": "f26518b9b4329f1fa4bf4b3c48d4f4c2e7d0180add74754b5efe2d1a667a4d36"
+  },
+  {
+    "path": "wiki/Operations.md",
+    "bytes": 80,
+    "sha256": "1e2ed4087c36b82872e660601092864ccac2fe1cf6bf0a6b0e13882cadf779b5"
+  },
+  {
+    "path": "wiki/Project-Overview.md",
+    "bytes": 84,
+    "sha256": "60c22ef295072d8f4e10ec5e56ef51dec3c71953c0f1b70ec06ec2a2bcd06877"
+  }
+]
